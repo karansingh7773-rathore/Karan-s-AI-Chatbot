@@ -29,14 +29,14 @@ app.add_middleware(
 )
 
 # --- Model Loading ---
-MODEL_PATH = "./gemma-2b-it-q4_k_m.gguf"
+MODEL_PATH = "./Meta-Llama-3-8B-Instruct.Q5_K_M.gguf"
 if not os.path.exists(MODEL_PATH):
-    raise FileNotFoundError(f"MODEL NOT FOUND: Please download 'gemma-2b-it-q4_k_m.gguf' and place it at {MODEL_PATH}")
+    raise FileNotFoundError(f"MODEL NOT FOUND: Please download 'llama-3-8b-instruct.q5_k_m.gguf' and place it at {MODEL_PATH}")
 
-print("🧠 Loading local Gemma model...")
+print("🧠 Loading local Custom LLM model...")
 llm = Llama(
     model_path=MODEL_PATH,
-    chat_format="gemma",
+    chat_format="llama-3",
     n_ctx=8192,
     n_threads=4,
     n_gpu_layers=0 

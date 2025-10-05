@@ -3,3 +3,4 @@
 #Large model files
 *.gguf
 gemma-2b-it-q4_k_m.gguf
+Meta-Llama-3-8B-Instruct.Q5_K_M.gguf
