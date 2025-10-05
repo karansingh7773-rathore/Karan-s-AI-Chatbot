@@ -1,0 +1,13 @@
+#For the FastAPI web server, database, and environment variables
+fastapi
+uvicorn[standard]
+python-multipart
+jinja2
+motor
+python-dotenv
+
+#For the Azure AI Vision feature
+azure-cognitiveservices-vision-computervision
+python-dotenv
+# For running the local Gemma GGUF model
+llama-cpp-python
